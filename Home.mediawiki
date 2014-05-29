@@ -19,4 +19,4 @@ We also included <a href="https://github.com/ecologylab/BigSemanticsJava/tree/ma
 
 
 
-Please refer to the [wiki for cross-platform BigSemantics] (https://github.com/ecologylab/BigSemantics/wiki) for support.
+Please refer to the [https://github.com/ecologylab/BigSemantics/wiki wiki for cross-platform BigSemantics] for support.
