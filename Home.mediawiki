@@ -8,7 +8,7 @@ To make it easy to use semantics in these applications, BigSemantics automatical
 
 The BigSemantics runtime uses a callback mechanism to asynchronously return extracted metadata (as instances of metadata classes). You will need to first create a ''session'', and then request semantics with a callback method. See details in [/ecologylab/BigSemantics/wiki/Use-extracted-metadata-in-programs Using Extracted Metadata in Programs].
 
-With support from the underlying [https://github.com/ecologylab/simpl/wiki S.IM.PL.] framework, extracted semantics can be serialized, transferred across systems, and deserialized into native objects in another program. Special handling is needed to make sure that information can be transferred correctly. See the tutorial on [[Exchange semantic data across system boundaries | Exchanging semantics]].
+With support from the underlying [https://github.com/ecologylab/simpl/wiki S.IM.PL.] framework, extracted semantics can be serialized, transferred across systems, and deserialized into native objects in another program. Special handling is needed to make sure that information can be transferred correctly. See the tutorial on [ /ecologylab/BigSemantics/wiki/Exchange-semantic-data-across-system-boundariesExchange Exchanging semantic data across system boundaries].
 
 We also included <a href="https://github.com/ecologylab/BigSemanticsJava/tree/master/BigSemanticsSDK/src/ecologylab/bigsemantics/example">code samples</a> in the BigSemantics source, for you to get started:
 
